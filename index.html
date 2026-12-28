@@ -694,9 +694,24 @@
         animation: none;
       }
     }
+    .featured-project { margin:0 0 72px; }
+    .featured-label { margin:0 0 18px;color:var(--cyan);font:14px/1.4 var(--sans); }
+    .featured-artwork { position:relative;display:block;isolation:isolate; }
+    .featured-artwork img { display:block;width:100%;height:auto;aspect-ratio:1800/1108;object-fit:contain; }
+    .featured-artwork::after { content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,rgba(5,6,9,.85));pointer-events:none; }
+    .featured-artwork h2 { position:absolute;left:30px;bottom:24px;z-index:1;margin:0;color:var(--text);font:700 52px/1 Quantify,Arial,sans-serif;letter-spacing:0;white-space:nowrap; }
+    .featured-caption { display:flex;align-items:center;justify-content:space-between;gap:28px;padding:24px 0 0; }
+    .featured-caption>div { max-width:740px; }
+    .featured-caption p { margin:0;color:var(--muted);font:16px/1.6 var(--sans); }
+    .featured-caption .featured-credit { margin-bottom:8px;color:var(--text);font-size:14px; }
+    .featured-caption>.product-link { flex-shrink:0;font-size:14px; }
+    @media(max-width:720px) { .featured-project { margin-bottom:48px; }.featured-artwork h2 { left:18px;bottom:18px;font-size:32px; }.featured-caption { align-items:flex-start;flex-direction:column;gap:18px; } }
   </style>
+<link rel="stylesheet" href="assets/i18n/site.css">
+<script src="assets/i18n/dictionary.js" defer></script>
+<script src="assets/i18n/site.js" defer></script>
 </head>
-<body>
+<body class="attaq-home">
   <div class="page">
     <main>
       <section class="hero" aria-label="ATTAQ LAB">
@@ -709,6 +724,15 @@
           </div>
         </div>
 
+      </section>
+
+      <section class="featured-project" aria-labelledby="featured-title">
+        <p class="featured-label">Featured art project</p>
+        <a class="featured-artwork" href="ti-si-boja/" aria-label="Explore TI SI BOJA">
+          <img src="assets/ti-si-boja-exhibition/ti-si-boja/0N6A5642.jpg" alt="Visitors using their bodies and gestures to interact with the installation" width="1800" height="1108" decoding="async" fetchpriority="high">
+          <h2 id="featured-title">TI SI BOJA</h2>
+        </a>
+        <div class="featured-caption"><div><p class="featured-credit">An art project by Artemy (Zen) Naidenov</p><p>Movement and the colours of a viewer’s clothing become brushstrokes in an evolving digital painting.</p></div><a class="product-link" href="ti-si-boja/">View installation <span aria-hidden="true">&#8599;</span></a></div>
       </section>
 
       <section class="product-shelf" aria-labelledby="products-title">
@@ -732,17 +756,6 @@
             <h2>ATTAQ Motion Canvas</h2>
             <p>An interactive installation that transforms movement into expressive generative artwork in real time.</p>
             <span class="product-link">Explore Motion Canvas</span>
-          </div>
-        </a>
-
-        <a class="product-card" href="ti-si-boja/" aria-label="Explore TI SI BOJA">
-          <div class="product-visual">
-            <img src="images/ti-si-boja/ti-si-boja-03.jpg" alt="A participant transformed into vivid virtual paint in TI SI BOJA" loading="lazy" decoding="async" />
-          </div>
-          <div class="product-copy">
-            <h2>TI SI BOJA</h2>
-            <p>An interactive digital art installation where movement becomes fluid virtual paint and every participant creates a temporary, unrepeatable work.</p>
-            <span class="product-link">Explore TI SI BOJA</span>
           </div>
         </a>
 

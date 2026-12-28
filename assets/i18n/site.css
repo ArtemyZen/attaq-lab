@@ -1,0 +1,39 @@
+.site-language-switcher{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:0;margin:0 0 20px;padding:0;position:relative;z-index:12;font:400 14px/1.3 Arial,sans-serif;letter-spacing:0;isolation:isolate}
+.site-language-switcher button{appearance:none;flex:0 0 auto;width:auto;min-width:0;min-height:36px;margin:0;padding:8px 12px;border:1px solid transparent;border-radius:0;background:transparent;color:var(--muted,#b3bdc8);font:inherit;text-transform:none;letter-spacing:0;box-shadow:none;transform:none;cursor:pointer;text-shadow:none}
+.site-language-switcher button:hover{color:var(--text,#f5f7ef);background:rgba(83,233,255,.06);transform:none;box-shadow:none}
+.site-language-switcher button[aria-pressed=true]{color:var(--cyan,#53e9ff);border-bottom-color:currentColor;background:rgba(83,233,255,.04)}
+.site-language-switcher button:focus-visible{outline:2px solid var(--cyan,#53e9ff);outline-offset:2px}
+.has-languages .site-language-switcher{margin:0 0 0 auto}
+.has-languages{flex-wrap:wrap;column-gap:24px;row-gap:8px;padding-block:12px}
+.has-languages>a:last-child{max-width:240px;white-space:normal;text-align:right}
+.sidebar>.site-language-switcher{justify-content:flex-start;margin-bottom:12px;flex-shrink:0}
+html[lang=ru]{--display:Arial,Helvetica,sans-serif;--mono:Arial,Helvetica,sans-serif}
+html[lang=ru] :where(h2,h3,.button,.nav-link,.product-link){letter-spacing:0;line-height:1.14}
+html[lang=ru] :where(.product-copy h2,.shelf-title){overflow-wrap:anywhere}
+html[lang=ru] .product-copy h2{font-family:Quantify,Arial,sans-serif;font-size:36px;overflow-wrap:normal;word-break:normal}
+:where(html[lang=ru],html[lang=sr-Latn]) .shelf-title{font-size:38px;line-height:1.15}
+html[lang=ru] :where(.product-copy,.section-heading,.intro-grid,.art-feature-copy,.flow-step){min-width:0}
+:where(html[lang=ru],html[lang=sr-Latn]) :where(.button,.cta-actions button,.project-button){white-space:normal;height:auto;min-height:48px;line-height:1.3}
+@media(max-width:720px){.has-languages{gap:12px;align-items:center}.has-languages .site-language-switcher{order:3;flex-basis:100%;justify-content:flex-end}.has-languages>a:last-child{margin-left:auto;max-width:60%}.site-language-switcher button{padding:8px 10px}.site-language-switcher{margin-bottom:12px}}
+@media(max-width:520px){:where(html[lang=ru],html[lang=sr-Latn]) .shelf-title{font-size:30px}html[lang=ru] .product-copy h2{font-size:30px}}
+html[lang=ru] .intro::before{content:'АУДИО / БРАУЗЕР / ИНСТРУМЕНТЫ'}
+html[lang=sr-Latn] .intro::before{content:'AUDIO / PREGLEDAČ / ALATI'}
+html[lang=ru] .presets::before{content:'Заводские пресеты'}
+html[lang=sr-Latn] .presets::before{content:'Fabričke postavke'}
+html[lang=ru] .switch::before{content:'ВЫКЛ'}
+html[lang=ru] .toggle input:checked+.switch::before{content:'ВКЛ'}
+html[lang=sr-Latn] .switch::before{content:'NE'}
+html[lang=sr-Latn] .toggle input:checked+.switch::before{content:'DA'}
+@media(max-width:720px){html[lang=ru] .section h2{font-size:32px;line-height:1.15;overflow-wrap:anywhere}html[lang=ru] .flow-step h3{font-size:30px;line-height:1.15}}
+@media(max-width:520px){#crowdscape-title{font-size:44px;letter-spacing:0}html[lang=ru] .intro h1{font-size:26px;letter-spacing:0}.attaq-home .hero h1{font-size:46px;letter-spacing:0}}
+@media(max-width:360px){#crowdscape-title{font-size:38px}.attaq-home .hero h1{font-size:40px}html[lang=ru] .intro h1{font-size:22px}}
+.app:has(>.site-language-switcher)::before{top:52px;left:18px;right:18px;white-space:normal;text-align:right;font-size:9px;line-height:1.3}
+html[data-site-page=attaq-old-radio] .app::before{content:'TUNE / AM / SIGNAL WAIT'}
+html[data-site-page=attaq-vinyl-wrecker] .app::before{content:'PLAY / 33 RPM / GROOVE WAIT'}
+html[data-site-page=attaq-tape-chewer] .app::before{content:'REC / BLACK TRACKING / INPUT WAIT'}
+html[lang=ru][data-site-page=attaq-old-radio] .app::before{content:'НАСТРОЙКА / ОЖИДАНИЕ СИГНАЛА'}
+html[lang=ru][data-site-page=attaq-vinyl-wrecker] .app::before{content:'ВОСПРОИЗВЕДЕНИЕ / 33 ОБ/МИН'}
+html[lang=ru][data-site-page=attaq-tape-chewer] .app::before{content:'ЗАПИСЬ / ОЖИДАНИЕ СИГНАЛА'}
+html[lang=sr-Latn][data-site-page=attaq-old-radio] .app::before{content:'PODEŠAVANJE / ČEKANJE SIGNALA'}
+html[lang=sr-Latn][data-site-page=attaq-vinyl-wrecker] .app::before{content:'REPRODUKCIJA / 33 OBR/MIN'}
+html[lang=sr-Latn][data-site-page=attaq-tape-chewer] .app::before{content:'SNIMANJE / ČEKANJE SIGNALA'}

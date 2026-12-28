@@ -1557,6 +1557,9 @@
       .itch-support { right: 12px; bottom: 12px; }
     }
   </style>
+<link rel="stylesheet" href="../assets/i18n/site.css">
+<script src="../assets/i18n/dictionary.js" defer></script>
+<script src="../assets/i18n/site.js" defer></script>
 </head>
 <body data-theme="attaq">
   <div id="app">
@@ -3836,10 +3839,10 @@
 
     els.selectedContent.className = '';
     els.selectedContent.innerHTML = `
-      <div class="selected-title">${escapeHtml(selected.title)}</div>
+      <div class="selected-title" data-no-i18n>${escapeHtml(selected.title)}</div>
       <div class="row wrap" style="margin-top:10px;">${statusBadges}</div>
       <div class="divider"></div>
-      <div class="stat"><span>Project</span><strong>${escapeHtml(root?.title || selected.title)}</strong></div>
+      <div class="stat"><span>Project</span><strong data-no-i18n>${escapeHtml(root?.title || selected.title)}</strong></div>
       <div class="stat"><span>Parent</span><strong>${escapeHtml(parent?.title || 'none')}</strong></div>
       <div class="node-note-block">
         <label class="node-note-label" for="nodeNoteField">Note</label>
@@ -4090,7 +4093,7 @@
     const connectionCount = relatedLinksForNode(node.id).length;
 
     els.contextMenu.innerHTML = `
-      <div class="context-title">${escapeHtml(node.title)}</div>
+      <div class="context-title" data-no-i18n>${escapeHtml(node.title)}</div>
       <button class="add-child-main" data-action="add-child" data-icon="plus">+ Child node</button>
       <div class="context-main-action">
         <button class="main-toggle ${node.closed ? 'closed' : ''}" data-action="toggle-closed" data-icon="${node.closed ? 'eye' : 'check'}">${node.closed ? 'Reopen node' : 'Close node'}</button>
